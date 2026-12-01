@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>灯 ― 夜の喫茶店</title>
+<meta name="description" content="閉店間際の喫茶店で交わされる、短い会話の物語。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stage" data-mood="title">
+  <div id="bg" role="img" aria-label="夜の喫茶店の店内。革のソファと、灯りの落ちた天井"></div>
+  <div class="veil"></div>
+  <div class="glow"></div>
+</div>
+
+<!-- タイトル -->
+<section id="title" class="screen is-on" aria-label="タイトル">
+  <div class="title-inner">
+    <p class="kicker">喫茶「灯」・夜</p>
+    <h1 class="brand">灯</h1>
+    <p class="sub">短編ノベル</p>
+    <div class="rule"></div>
+    <button id="start" class="ghost" type="button">はじめる</button>
+    <p id="found" class="found">見つけた終わり　0 / 3</p>
+  </div>
+
+  <div class="credit-wrap">
+    <div id="credit" class="credit">
+      <p>写真：Dick Thomas Johnson「Interior of Cafe American, Sennichimae, Osaka - Dec 11, 2021」／
+        <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>.
+        Wikimedia Commons より取得し、リサイズと色調の調整を加えて使用。</p>
+      <p>フォント：Shippori Mincho（FONTDASU）／ SIL Open Font License 1.1</p>
+    </div>
+    <button id="credit-toggle" class="credit-btn" type="button">素材</button>
+  </div>
+</section>
+
+<!-- 本文 -->
+<section id="game" class="screen" aria-label="本文" tabindex="-1">
+  <div id="textbox">
+    <div class="tb-inner">
+      <div id="speaker"></div>
+      <div id="line"></div>
+    </div>
+  </div>
+  <div id="choices" class="choices"></div>
+  <div id="cursor" aria-hidden="true">▾</div>
+</section>
+
+<!-- エンディング -->
+<section id="ending" class="screen" aria-label="エンディング">
+  <div id="end-lines" class="end-lines"><div id="end-inner" class="end-inner"></div></div>
+  <div class="end-card">
+    <p id="end-no" class="end-no"></p>
+    <h2 id="end-title" class="end-title"></h2>
+    <p id="end-tag" class="end-tag"></p>
+    <p id="end-count" class="end-count"></p>
+    <div class="end-actions">
+      <button id="again" class="ghost" type="button">もう一度</button>
+      <button id="totitle" class="ghost" type="button">タイトルへ</button>
+    </div>
+  </div>
+  <p class="credit-mini">写真：Dick Thomas Johnson（CC BY 2.0）／ フォント：Shippori Mincho（OFL）</p>
+</section>
+
+<script src="story.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
